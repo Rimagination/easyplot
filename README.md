@@ -10,7 +10,13 @@
 
 # EasyPlot
 
-EasyPlot 是面向科研数据分析与作图的 AI Agent Skill。它把数据准备、统计分析、图形设计、组合排版和出版前检查放在一个入口中；默认使用 R/ggplot2，用户明确要求 Python 时使用 Python 科学绘图库，并保留现有项目的分析约定。
+**把实验数据或已有统计结果做成论文图表。** EasyPlot 是科研绘图与数据分析 Skill，默认用 R 和 ggplot2，也支持 Python。已有置信区间时，可以直接用原值作图。
+
+**Scientific plotting for R and Python.** Give EasyPlot a dataset or a results table. The agent skill uses ggplot2 by default and can produce publication figures in Python on request. It checks panel alignment, fonts and output size.
+
+> Plot the supplied estimates and confidence intervals in their original group order. Export a PDF and a PNG with the plotting script. Keep the reported intervals unchanged.
+
+[Skill instructions](SKILL.md) · [Color palettes](references/palette-library.md) · [Figure layouts](references/templates.md)
 
 ## 能做什么
 
