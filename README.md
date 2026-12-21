@@ -10,27 +10,11 @@
 
 # EasyPlot
 
+**简体中文** · [English](./README.en.md)
+
 **把实验数据或已有统计结果做成论文图表。** EasyPlot 是科研绘图与数据分析 Skill，默认用 R 和 ggplot2，也支持 Python。已有置信区间时，可以直接用原值作图。
 
-**Scientific plotting for R and Python.** Give EasyPlot a dataset or a results table. The agent skill uses ggplot2 by default and can produce publication figures in Python on request. It checks panel alignment, fonts and output size.
-
-> Plot the supplied estimates and confidence intervals in their original group order. Export a PDF and a PNG with the plotting script. Keep the reported intervals unchanged.
-
-[Skill instructions](SKILL.md) · [Color palettes](references/palette-library.md) · [Figure layouts](references/templates.md)
-
-## 能做什么
-
-- **分析与数据准备**：围绕研究问题检查实验单位、变量、缺失值、重复结构和不确定性；已有结果作图时保留原有分析，不为作图擅自重算。
-- **常见科研图形**：条形图、分布图与原始散点、时间序列、散点/回归、热图、机制/流程示意图，以及可复用的多面板组合。
-- **组合图与地图**：对齐可比较的绘图区；按地图用途声明底图来源、投影、范围和比例。中国地图工作流支持 `ggmapcn`，全球图区分 Robinson 等折衷投影与 Equal Earth 等积投影。
-- **有名字、可复用的色带**：包括 ggsci、ColorBrewer、viridis、CET、HCL、Okabe–Ito、Paul Tol、Scientific Colour Maps、cmocean，以及中国/东方色系。精确色带 ID 和组别顺序可写进脚本，在组合图中保持一致。
-- **期刊与导出检查**：显式处理图幅尺寸、字体、格式、分辨率和最终尺寸预览；提供元数据、对比度和灰度筛查及导出 provenance 工具。自动检查是预检，不能替代科学判断或期刊官方要求。
-
-## 色带目录
-
-离线目录收录 **335 个核心色带记录**，另有 **1,202 个 ggsci iTerm 扩展方案**。目录可以按类别、数据类型和色觉证据筛选，并复制唯一 ID 或代码调用。色盲友好候选会根据离散/连续/发散数据类型和类别数量选择；灰度与色觉模拟用于发现风险，不会自动给散点加形状或给曲线加线型。
-
-`china.*` 是 EasyPlot 按方案组合的 2kil 东方色原色，保留来源色名；`dongfang.*` 是早期经典色带衍生候选。两者来源不同，目录中分别标注。
+[快速使用](#快速使用) · [色带目录](#色带目录) · [图形模板](references/templates.md) · [技能说明](SKILL.md)
 
 <details>
 <summary>预览：经典科研、中国/东方与色盲友好配色</summary>
@@ -51,23 +35,47 @@
 [打开可搜索的离线色带目录](assets/palette-gallery/index.html) · [色带规则与来源说明](references/palette-library.md)
 </details>
 
-新图没有指定色带、项目也没有既定配色时，EasyPlot 会先询问偏好：自动匹配、柔和期刊风、经典科研、色盲友好、中国/东方色，或指定色带 ID/HEX。用户已有明确选择时直接沿用；相关图组只询问一次并保持颜色映射稳定。
-
 ## 快速使用
 
-在支持 Agent Skills 的 AI Agent 中直接描述任务；如果运行环境支持 `$skill` 显式调用，也可以使用 `$easyplot`。提供数据/已有分析结果、研究问题、目标图形和输出格式；如需 Python、指定期刊或色带，可一并说明。
+在支持 Agent Skills 的客户端加载本仓库的 [`SKILL.md`](SKILL.md)。使用默认路线时准备 R 和 ggplot2，下面的例子使用 Python。附上已有的汇总表，至少标明组别、估计值和置信区间上下界。若宿主支持显式调用，可使用 `$easyplot`。
 
 ```text
 $easyplot
 请用 Python 将这份已有汇总结果画成带置信区间的分组图，组别顺序沿用数据，使用 ggsci.npg.nrc，导出 PNG 和 PDF。
 ```
 
-也可以从分析开始：
+检查横轴顺序是否和表格一致，再任选一组对照估计值和区间端点。保留绘图脚本，方便改尺寸或配色后重新导出。
+
+## 绘图案例
+
+### 从实验数据开始
 
 ```text
 $easyplot
 请先检查这份实验数据的重复结构和缺失情况，再按实验单位分析 treatment 对 response 的影响；报告效应量和区间，并给我可复现的 R 脚本和图。
 ```
+
+### 组合多幅图
+
+```text
+把这两张图排成左右两个面板，保留各自的单位。共享同一套组别配色，对齐绘图区，并按最终印刷宽度检查标签是否被截断。
+```
+
+## 能做什么
+
+- **分析与数据准备**：围绕研究问题检查实验单位、变量、缺失值、重复结构和不确定性；已有结果作图时保留原有分析，不为作图擅自重算。
+- **常见科研图形**：条形图、分布图与原始散点、时间序列、散点/回归、热图、机制/流程示意图，以及可复用的多面板组合。
+- **组合图与地图**：对齐可比较的绘图区；按地图用途声明底图来源、投影、范围和比例。中国地图工作流支持 `ggmapcn`，全球图区分 Robinson 等折衷投影与 Equal Earth 等积投影。
+- **有名字、可复用的色带**：包括 ggsci、ColorBrewer、viridis、CET、HCL、Okabe–Ito、Paul Tol、Scientific Colour Maps、cmocean，以及中国/东方色系。精确色带 ID 和组别顺序可写进脚本，在组合图中保持一致。
+- **期刊与导出检查**：显式处理图幅尺寸、字体、格式、分辨率和最终尺寸预览；提供元数据、对比度和灰度筛查及导出 provenance 工具。自动检查是预检，不能替代科学判断或期刊官方要求。
+
+## 色带目录
+
+离线目录收录 **335 个核心色带记录**，另有 **1,202 个 ggsci iTerm 扩展方案**。目录可以按类别、数据类型和色觉证据筛选，并复制唯一 ID 或代码调用。色盲友好候选会根据离散/连续/发散数据类型和类别数量选择；灰度与色觉模拟用于发现风险，不会自动给散点加形状或给曲线加线型。
+
+`china.*` 是 EasyPlot 按方案组合的 2kil 东方色原色，保留来源色名；`dongfang.*` 是早期经典色带衍生候选。两者来源不同，目录中分别标注。
+
+新图没有指定色带、项目也没有既定配色时，EasyPlot 会先询问偏好：自动匹配、柔和期刊风、经典科研、色盲友好、中国/东方色，或指定色带 ID/HEX。用户已有明确选择时直接沿用；相关图组只询问一次并保持颜色映射稳定。
 
 ## 默认作图约定
 
