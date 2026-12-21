@@ -8,6 +8,8 @@
   <img alt="R and Python" src="https://img.shields.io/badge/R%20%2B%20Python-supported-568FC3?style=for-the-badge">
 </p>
 
+<div align="center">
+
 # EasyPlot
 
 **简体中文** · [English](./README.en.md)
@@ -15,6 +17,8 @@
 **把实验数据或已有统计结果做成论文图表。** EasyPlot 是科研绘图与数据分析 Skill，默认用 R 和 ggplot2，也支持 Python。已有置信区间时，可以直接用原值作图。
 
 [快速使用](#快速使用) · [色带目录](#色带目录) · [图形模板](references/templates.md) · [技能说明](SKILL.md)
+
+</div>
 
 <details>
 <summary>预览：经典科研、中国/东方与色盲友好配色</summary>

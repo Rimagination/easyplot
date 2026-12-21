@@ -8,6 +8,8 @@
   <img alt="R and Python" src="https://img.shields.io/badge/R%20%2B%20Python-supported-568FC3?style=for-the-badge">
 </p>
 
+<div align="center">
+
 # EasyPlot
 
 [简体中文](./README.md) · **English**
@@ -15,6 +17,8 @@
 **Create publication figures from experimental data or an existing results table.** EasyPlot uses R and ggplot2 by default and supports Python on request. It can plot your reported confidence intervals without recalculating them.
 
 [Quick start](#quick-start) · [Palette catalog](#palette-catalog) · [Figure layouts](references/templates.md) · [Skill instructions](SKILL.md)
+
+</div>
 
 <details>
 <summary>Preview scientific, East Asian and color vision deficiency palettes</summary>
