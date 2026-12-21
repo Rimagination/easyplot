@@ -96,3 +96,22 @@ $easyplot
 ## 许可
 
 EasyPlot 自有脚本、技能说明、文档和原创色带方案采用 MIT License，见 [`LICENSE`](LICENSE)。第三方色带数据与源码保留各自的上游许可和署名要求，详见 [`assets/palette-licenses/NOTICES.md`](assets/palette-licenses/NOTICES.md) 及相邻许可文件；仓库根目录的 MIT 许可不会覆盖这些第三方材料。东方传统色名与 HEX 色值按公版事实数据整理，并保留 2kil 来源标注；不包含其网站版式或页面设计。
+
+## 作者名片
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Rimagination/easygee/main/assets/readme/author-card.webp"><img src="https://raw.githubusercontent.com/Rimagination/easygee/main/assets/readme/author-card.webp" width="800" alt="川柏同学的名片，含 GitHub 账号 Rimagination 和微信二维码。点击查看原图。"></a>
+</p>
+
+## Star History
+
+<p align="center">
+  <a href="https://www.star-history.com/?repos=Rimagination%2Feasyplot&amp;type=date&amp;legend=top-left">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Rimagination%2Feasyplot&amp;type=date&amp;legend=top-left&amp;theme=dark">
+      <img src="https://api.star-history.com/svg?repos=Rimagination%2Feasyplot&amp;type=date&amp;legend=top-left&amp;theme=light" width="720" alt="GitHub Star 变化曲线 · Rimagination/easyplot">
+    </picture>
+  </a>
+</p>
+
+[查看交互版 Star History](https://www.star-history.com/?repos=Rimagination%2Feasyplot&type=date&legend=top-left)
